@@ -1,0 +1,25 @@
+body { font-family: Tahoma, sans-serif; background: #f4f6f8; margin: 0; color: #222; }
+nav { background: #184c78; padding: 12px 20px; }
+nav a { color: #fff; margin-left: 20px; text-decoration: none; }
+.container { max-width: 720px; margin: 0 auto; padding: 20px; }
+h1 { color: #184c78; }
+.field { margin-bottom: 16px; }
+label { display: block; font-weight: bold; margin-bottom: 4px; }
+input[type=text], input[type=email], input[type=password], select, textarea {
+  width: 100%; padding: 8px; border: 1px solid #bbb; border-radius: 4px;
+  box-sizing: border-box; font-family: inherit;
+}
+.options label { display: inline-block; font-weight: normal; margin-left: 16px; }
+button { background: #184c78; color: #fff; border: 0; padding: 9px 22px;
+  border-radius: 4px; cursor: pointer; font-family: inherit; }
+.error { color: #b00020; font-size: 0.9em; display: block; margin-top: 4px; }
+.error-box { background: #fdecea; border: 1px solid #f5c2c0; border-radius: 4px;
+  padding: 10px 18px; margin-bottom: 18px; }
+.success { background: #e8f5e9; border: 1px solid #b7dfb9; border-radius: 4px;
+  padding: 10px 18px; margin-bottom: 18px; }
+.card { background: #fff; border: 1px solid #ddd; border-radius: 6px;
+  padding: 12px 18px; margin-bottom: 14px; }
+.card h3 { margin: 0 0 6px; color: #184c78; }
+.card small { color: #666; }
+.search { display: flex; gap: 8px; margin-bottom: 18px; }
+.search input { flex: 1; }
