@@ -1,0 +1,13 @@
+[
+    {
+        "name": "امیرحسین قربانیان",
+        "email": "2676amirhossein2676@gmail.com",
+        "password": "$2y$10$zkCkgqlvwNyuiWeWRjNaY.oBUb8OkA0Ue19rQvrZlndvb.c22TgG2",
+        "gender": "male",
+        "interests": [
+            "programming"
+        ],
+        "agree": true,
+        "created_at": "2026-12-18 17:36"
+    }
+]
